@@ -17,8 +17,8 @@ I turn ideas into working prototypes, from a one-tap space game to tools for stu
 </p>
 
 <p>
-  <img align="left" width="25%" src="./assets/ybsk.png" alt="YBSK Gezi Platformu">
-  <strong>YBSK Gezi Platformu</strong><br>
+  <a href="https://github.com/furkangunes34/ybsk-trip-platform"><img align="left" width="25%" src="./assets/ybsk.png" alt="YBSK Gezi Platformu"></a>
+  <strong>YBSK Gezi Platformu</strong> &nbsp; · &nbsp; <a href="https://github.com/furkangunes34/ybsk-trip-platform">View project ↗</a><br>
   A QR-based trip guide for student groups.<br clear="left">
 </p>
 
